@@ -1,0 +1,24 @@
+Acme Corp — Information Security Policy (Sample)
+
+1. Purpose
+This policy defines minimum security practices for all employees and contractors who handle Acme systems or data.
+
+2. Passwords
+- Passwords must be at least 12 characters.
+- Multi-factor authentication (MFA) is required for email, VPN, and production systems.
+- Never share passwords or MFA codes with anyone, including IT.
+
+3. Data classification
+- Public: marketing materials, public website content.
+- Internal: handbooks, FAQs, non-sensitive process docs.
+- Confidential: customer data, payroll, unreleased product plans.
+- Confidential data must not be stored on personal devices or unapproved cloud apps.
+
+4. Incident reporting
+Security incidents (suspected phishing, malware, unauthorized access) must be reported to security@acme.example within 1 hour of discovery.
+
+5. Acceptable use
+Company email and devices are for business use. Personal use is allowed if it does not interfere with work or create security risk.
+
+6. Violations
+Violations may result in access revocation and disciplinary action up to termination.

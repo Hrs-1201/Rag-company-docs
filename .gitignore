@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds / caches
+dist/
+build/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# Environment & secrets (never commit)
+.env
+.env.*
+!.env.example
+apps/web/.env.local
+apps/web/.env*.local
+
+# Uploaded files (local disk)
+services/api/uploads/**
+!services/api/uploads/.gitkeep
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing / tooling
+playwright-report/
+test-results/
+
+# Docker volumes (if ever bind-mounted locally)
+rag_pgdata/
+postgres-data/
+
+# Misc
+*.pem
+.vercel
+.railway

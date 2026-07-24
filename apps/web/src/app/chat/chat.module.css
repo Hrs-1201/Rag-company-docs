@@ -1,0 +1,93 @@
+.layout {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1rem;
+  min-height: calc(100vh - 120px);
+}
+
+.header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  letter-spacing: -0.02em;
+}
+
+.thread {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(201, 213, 223, 0.9);
+  border-radius: calc(var(--radius) + 2px);
+  box-shadow: var(--shadow-soft);
+  padding: 1.1rem;
+  overflow: auto;
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.bubble {
+  max-width: min(100%, 640px);
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+
+.user {
+  justify-self: end;
+  background: var(--teal);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.assistant {
+  justify-self: start;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-bottom-left-radius: 4px;
+}
+
+.citations {
+  margin-top: 0.75rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.citation {
+  border-left: 3px solid var(--teal);
+  padding: 0.45rem 0.65rem;
+  background: var(--teal-soft);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.82rem;
+  color: var(--teal-deep);
+}
+
+.citation strong {
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.65rem;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(201, 213, 223, 0.9);
+  border-radius: calc(var(--radius) + 2px);
+  padding: 0.75rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.composer textarea {
+  resize: none;
+  min-height: 52px;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: var(--ink);
+  padding: 0.45rem 0.35rem;
+}
+
+@media (max-width: 640px) {
+  .composer {
+    grid-template-columns: 1fr;
+  }
+}

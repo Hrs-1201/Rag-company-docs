@@ -1,0 +1,23 @@
+{
+  "name": "rag-company-docs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Company Docs Q&A — RAG app (Phase A Project 1)",
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=web & npm run dev --workspace=api",
+    "dev:web": "npm run dev --workspace=web",
+    "dev:api": "npm run dev --workspace=api",
+    "build": "npm run build --workspace=api && npm run build --workspace=web",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:migrate": "npm run db:migrate --workspace=api",
+    "db:seed": "npm run db:seed --workspace=api"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

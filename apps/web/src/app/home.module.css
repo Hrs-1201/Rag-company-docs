@@ -1,0 +1,135 @@
+.hero {
+  width: min(100% - 2rem, var(--max));
+  margin: 0 auto;
+  min-height: calc(100vh - 64px);
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 2rem 0 3rem;
+}
+
+.brand-lockup {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.brand-lockup em {
+  font-style: normal;
+  color: var(--teal);
+}
+
+.headline {
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+  max-width: 28ch;
+}
+
+.support {
+  color: var(--ink-soft);
+  line-height: 1.65;
+  max-width: 42ch;
+  margin-bottom: 1.6rem;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.visual {
+  position: relative;
+  min-height: 360px;
+  border-radius: 28px;
+  overflow: hidden;
+  background:
+    linear-gradient(145deg, #0b7a6e 0%, #134e5e 48%, #1b3348 100%);
+  box-shadow: var(--shadow-soft);
+  animation: drift 7s ease-in-out infinite;
+}
+
+.visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.18), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(215, 239, 233, 0.2), transparent 45%);
+}
+
+.doc-stack {
+  position: absolute;
+  inset: 12% 10% 10% 12%;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.sheet {
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  color: var(--ink);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  transform-origin: center;
+}
+
+.sheet:nth-child(1) {
+  transform: rotate(-3deg) translateY(6px);
+  opacity: 0.92;
+}
+
+.sheet:nth-child(2) {
+  transform: rotate(2deg);
+}
+
+.sheet:nth-child(3) {
+  transform: rotate(-1deg) translateY(-4px);
+}
+
+.sheet strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.sheet p {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+
+.line {
+  height: 7px;
+  border-radius: 999px;
+  background: #d7e2ea;
+  margin-top: 0.45rem;
+}
+
+.line.short {
+  width: 62%;
+}
+
+.line.mid {
+  width: 78%;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-top: 1.5rem;
+  }
+
+  .visual {
+    min-height: 300px;
+    order: -1;
+  }
+}
