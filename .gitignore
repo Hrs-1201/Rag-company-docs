@@ -16,12 +16,12 @@ coverage/
 .env
 .env.*
 !.env.example
-apps/web/.env.local
-apps/web/.env*.local
+web/.env.local
+web/.env*.local
 
 # Uploaded files (local disk)
-services/api/uploads/**
-!services/api/uploads/.gitkeep
+api/uploads/**
+!api/uploads/.gitkeep
 
 # Logs & debug
 logs/

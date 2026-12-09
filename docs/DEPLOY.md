@@ -5,9 +5,9 @@ Target: **Vercel** (Next.js web) + **Railway** (API) + **Neon** (Postgres + pgve
 ## Architecture (production)
 
 ```text
-Browser → Vercel (apps/web)
+Browser → Vercel (web)
               ↓ NEXT_PUBLIC_API_URL
-         Railway (services/api)
+         Railway (api)
               ↓ DATABASE_URL
          Neon Postgres + pgvector
 ```
@@ -111,7 +111,7 @@ Demo user from migration:
 
 1. Vercel → **Add New Project** → import `rag-company-docs`  
 2. Configure:
-   - **Root Directory:** `apps/web`  
+   - **Root Directory:** `web`  
    - Framework: Next.js (auto)  
 3. Environment variable:
 

@@ -4,8 +4,8 @@
   "private": true,
   "description": "Company Docs Q&A — RAG app (Phase A Project 1)",
   "workspaces": [
-    "apps/*",
-    "services/*"
+    "web",
+    "api"
   ],
   "scripts": {
     "dev": "npm run dev --workspace=web & npm run dev --workspace=api",

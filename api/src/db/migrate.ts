@@ -5,8 +5,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-// services/api/src/db → repo root db/migrations
-const migrationsDir = path.resolve(__dirname, "../../../../db/migrations");
+// api/src/db → repo root db/migrations
+const migrationsDir = path.resolve(__dirname, "../../../db/migrations");
 
 async function ensureMigrationsTable() {
   await pool.query(`

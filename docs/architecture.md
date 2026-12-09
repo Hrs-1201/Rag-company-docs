@@ -29,11 +29,11 @@ flowchart LR
 
 | Piece | Role |
 | --- | --- |
-| `apps/web` | Login, document upload/list, chat UI with citations |
-| `services/api` | Auth, upload, ingest, retrieve, generate |
-| `services/api/src/rag/ingest.ts` | Extract text → chunk → embed → store |
-| `services/api/src/rag/retrieve.ts` | Embed question → cosine similarity top-k |
-| `services/api/src/rag/generate.ts` | Prompt LLM with context → answer + citations |
+| `web` | Login, document upload/list, chat UI with citations |
+| `api` | Auth, upload, ingest, retrieve, generate |
+| `api/src/rag/ingest.ts` | Extract text → chunk → embed → store |
+| `api/src/rag/retrieve.ts` | Embed question → cosine similarity top-k |
+| `api/src/rag/generate.ts` | Prompt LLM with context → answer + citations |
 | PostgreSQL + pgvector | Users, docs, chunk vectors, chat history |
 
 ## Ingest (planned)

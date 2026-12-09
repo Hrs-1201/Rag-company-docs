@@ -41,8 +41,8 @@ Deploy: [docs/DEPLOY.md](./docs/DEPLOY.md)
 
 ```text
 rag-company-docs/
-├── apps/web/                 # Next.js UI (login, docs, chat)
-├── services/api/             # Express RAG API
+├── web/                      # Next.js UI (login, docs, chat)
+├── api/                      # Express RAG API
 │   └── src/rag/              # ingest / retrieve / generate
 ├── db/
 │   ├── migrations/           # SQL schema + demo user
@@ -79,7 +79,7 @@ Set at least:
 | `EMBEDDING_PROVIDER` | `local` (offline) or `openai` |
 | `CHAT_PROVIDER` | `local` or `openai` |
 | `OPENAI_API_KEY` | Required only for `openai` mode |
-| `NEXT_PUBLIC_API_URL` | `http://localhost:4000` (also set in `apps/web/.env.local`) |
+| `NEXT_PUBLIC_API_URL` | `http://localhost:4000` (also set in `web/.env.local`) |
 
 ### 2. Database
 

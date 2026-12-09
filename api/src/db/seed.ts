@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
  */
 async function seed() {
   const __dirname = path.dirname(fileURLToPath(import.meta.url));
-  const sampleDir = path.resolve(__dirname, "../../../../db/seed/sample-docs");
+  const sampleDir = path.resolve(__dirname, "../../../db/seed/sample-docs");
   const uploadDir = path.resolve(
     process.env.UPLOAD_DIR ?? path.resolve(__dirname, "../../uploads"),
     "samples"
