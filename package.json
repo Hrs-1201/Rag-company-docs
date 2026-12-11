@@ -18,6 +18,6 @@
     "db:seed": "npm run db:seed --workspace=api"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.0.0"
   }
 }
