@@ -14,6 +14,8 @@
   --shadow-soft: 0 18px 40px rgba(18, 32, 51, 0.08);
   --radius: 14px;
   --radius-sm: 10px;
+  --font-fraunces: Georgia, "Times New Roman", serif;
+  --font-sora: Arial, Helvetica, sans-serif;
   --font-display: var(--font-fraunces), Georgia, serif;
   --font-body: var(--font-sora), sans-serif;
   --max: 1120px;
